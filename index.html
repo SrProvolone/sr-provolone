@@ -312,7 +312,7 @@ const P=[{"cod":"10177","m":"Viçosa","t":"Doce de leite zero açúcar","c":"Doc
 {"cod":"10136","m":"Dinart","t":"Queijo artesanal capa preta","c":"Queijos e Laticínios","h":"Só na loja","f":"whatsapp","b":"","img":"img/26168077b5c0.webp"},
 {"cod":"10135","m":"Tomé","t":"Trança temperada","c":"Queijos e Laticínios","h":"Só na loja","f":"whatsapp","b":"","img":"img/d817c50a61d3.webp"},
 {"cod":"10134","m":"Serra da Abelha","t":"Queijo colonial meia lua","c":"Queijos e Laticínios","h":"Só na loja","f":"whatsapp","b":"","img":"img/6e53e3826bcc.webp"},
-{"cod":"10133","m":"Fazenda Ferradura","t":"Queijo meia cura","c":"Queijos e Laticínios","h":"Só na loja","f":"whatsapp","b":""},
+{"cod":"10133","m":"Fazenda Ferradura","t":"Queijo meia cura","c":"Queijos e Laticínios","h":"Só na loja","f":"whatsapp","b":"","img":"img/e6361504837b.webp"},
 {"cod":"10132","m":"Tomé","t":"Kit provoleto","c":"Queijos e Laticínios","h":"Só na loja","f":"whatsapp","b":"","img":"img/6cc837526e84.webp"},
 {"cod":"10131","m":"Dinart","t":"Queijo artesanal com manjericão","c":"Queijos e Laticínios","h":"Só na loja","f":"whatsapp","b":"","img":"img/80f0ad91c233.webp"},
 {"cod":"10129","m":"Bom da Fazenda","t":"Muçarela palito condimentada","c":"Queijos e Laticínios","z":"Tamanho: 200 g.","img":"img/9e846d08cd1d.webp","h":"Só na loja","f":"whatsapp","b":""},
@@ -424,7 +424,10 @@ const P=[{"cod":"10177","m":"Viçosa","t":"Doce de leite zero açúcar","c":"Doc
 {"cod":"0202","m":"Salgado Irmãos","t":"Manteiga Turvo com sal","c":"Queijos e Laticínios","z":"Tamanho: 200 g.","img":"img/d63c018ca64c.webp","h":"Só na loja","f":"whatsapp","b":""},
 {"cod":"0204","m":"Costa Doce","t":"Azeite extra virgem não filtrado","c":"Azeites e Conservas","z":"Tamanho: 250 ml.","img":"img/79102457ff67.webp","f":"comprar","u":"https://www.mercadolivre.com.br/azeite-costa-doce-extra-virgem-nao-filtrado-250ml/up/MLBU4932053916","b":""},
 {"cod":"0205","m":"Costa Doce","t":"Azeite sabor limão siciliano","c":"Azeites e Conservas","z":"Tamanho: 250 ml.","img":"img/139aad9efb96.webp","f":"comprar","u":"https://www.mercadolivre.com.br/azeite-costa-doce-sabor-limao-siciliano-250ml/up/MLBU4932059456?pdp_filters=seller_id%3A3255124164","b":""},
-{"cod":"0206","m":"Costa Doce","t":"Azeite sabor manjericão italiano","c":"Azeites e Conservas","z":"Tamanho: 250 ml.","img":"img/4c01b5d71112.webp","f":"comprar","u":"https://www.mercadolivre.com.br/azeite-costa-doce-sabor-manjericao-italiano-250ml/up/MLBU4932059436?pdp_filters=seller_id%3A3255124164","b":""}];
+{"cod":"0206","m":"Costa Doce","t":"Azeite sabor manjericão italiano","c":"Azeites e Conservas","z":"Tamanho: 250 ml.","img":"img/4c01b5d71112.webp","f":"comprar","u":"https://www.mercadolivre.com.br/azeite-costa-doce-sabor-manjericao-italiano-250ml/up/MLBU4932059436?pdp_filters=seller_id%3A3255124164","b":""},
+{"cod":"10180","m":"Tomé","t":"Trança tradicional","c":"Queijos e Laticínios","z":"Vendido por quilo.","h":"Só na loja","f":"whatsapp","b":"","img":"img/a7fb7d10dc52.webp"},
+{"cod":"10179","m":"Dinart","t":"Parmesão 4x1","c":"Queijos e Laticínios","z":"Vendido por quilo.","h":"Só na loja","f":"whatsapp","b":"","img":"img/df2d81e109d8.webp"},
+{"cod":"10178","m":"Dinart","t":"Parmesão tradicional","c":"Queijos e Laticínios","z":"Vendido por quilo.","h":"Só na loja","f":"whatsapp","b":"","img":"img/8c3015896298.webp"}];
 const ORDEM=["Doce de Leite", "Goiabadas e Cocadas", "Bananada", "Caldas e Compotas", "Doce na Palha", "Docinhos", "Zero Açúcar Adicionado", "Geleias", "Kits e Promoções", "Queijos e Laticínios", "Provolone Desidratado", "Frios e Embutidos", "Biscoitos e Torradas", "Cafés Gourmet", "Azeites e Conservas", "Vinagretes", "Bebidas"];
 P.sort((a,b)=>(a.img?0:1)-(b.img?0:1)||a.m.localeCompare(b.m,"pt")||a.t.localeCompare(b.t,"pt"));
 let atual="Todos";
